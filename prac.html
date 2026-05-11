@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Operators Example</h2>
+
+Enter x:
+<input type="number" id="x"><br><br>
+
+Enter y:
+<input type="number" id="y"><br><br>
+
+<button onclick="check()">Check</button>
+
+<p id="result"></p>
+
+<script>
+
+function check(){
+
+let x = Number(document.getElementById("x").value);
+let y = Number(document.getElementById("y").value);
+
+let output = "";
+
+output += "x > y = " + (x > y) + "<br>";
+output += "x < y = " + (x < y) + "<br>";
+output += "x == y = " + (x == y) + "<br>";
+
+let res = (x > y) ? "x is greater" : "y is greater";
+
+output += res;
+
+document.getElementById("result").innerHTML = output;
+
+console.log("x > y =", x > y);
+console.log("x < y =", x < y);
+console.log("x == y =", x == y);
+console.log(res);
+
+}
+
+</script>
+
+</body>
+</html>

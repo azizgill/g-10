@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Operators and Expressions</h2>
+
+<p id="compare"></p>
+<p id="logic"></p>
+<p id="ternary"></p>
+
+<script>
+
+var x = 8;
+var y = 4;
+
+// Comparison Operators
+var compareResult = "x > y : " + (x > y) + 
+"<br>x < y : " + (x < y) + 
+"<br>x == y : " + (x == y);
+
+document.getElementById("compare").innerHTML = compareResult;
+console.log("Comparison Operators:");
+console.log("x > y =", x > y);
+console.log("x < y =", x < y);
+console.log("x == y =", x == y);
+
+
+// Logical Operators
+var logicResult = "(x > y && y > 0) : " + (x > y && y > 0) +
+"<br>(x < y || y > 0) : " + (x < y || y > 0);
+
+document.getElementById("logic").innerHTML = logicResult;
+console.log("Logical Operators:");
+console.log("(x > y && y > 0) =", x > y && y > 0);
+console.log("(x < y || y > 0) =", x < y || y > 0);
+
+
+// Ternary Operator
+var result = (x > y) ? "x is greater than y" : "y is greater than x";
+
+document.getElementById("ternary").innerHTML = "Ternary Result: " + result;
+console.log("Ternary Result:", result);
+
+</script>
+
+</body>
+</html>

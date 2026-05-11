@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Changer</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial;
+            transition: 0.5s;
+        }
+        button{
+            padding:10px 15px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>Dynamic Theme Changer</h2>
+    <button onclick="changeColor()">Change Background Color</button>
+    <button onclick="toggleMode()">Dark / Light Mode</button>
+    <script>
+        // Function to generate random color
+        function getRandomColor() {
+            let letters = "0123456789ABCDEF";
+            let color = "#";
+            for (let i = 0; i < 6; i++) {
+                color += letters[Math.floor(Math.random() * 16)];
+            }
+            return color;
+        }
+
+        // Function to change background color
+        function changeColor() {
+            document.body.style.backgroundColor = getRandomColor();
+        }
+
+        // Function to toggle dark/light mode
+        function toggleMode() {
+            let body = document.body;
+            if (body.style.backgroundColor === "" || body.style.backgroundColor === "rgb(255, 255, 255)") {
+                body.style.backgroundColor = "#333";
+                body.style.color = "#fff";
+            } else {
+                body.style.backgroundColor = "#fff";
+                body.style.color = "#000";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>3 Attempts Allowed</h2>
+    <input type="password" id="pwd">
+    <button onclick="check()">Submit</button>
+    <p id="msg"></p>
+    <!-- <h2>Change Background Color</h2>
+    <button onclick="changeColor()">Change</button> -->
+
+    <!-- <h2>digital clock</h2>
+        <h1 id="clock"></h1> -->
+
+    <!-- <h2>login page</h2>
+    <input type="text" id="user" placeholder="Username"><br><br>
+    <input type="password" id="pass" placeholder="Password"><br><br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p> -->
+
+    <script>
+        let attempts = 0;
+
+        function check() {
+            attempts++;
+
+            if (document.getElementById("pwd").value === "admin") {
+                document.getElementById("mssg").innerHTML = "Access Granted";
+            } 
+            else if (attempts < 3) {
+                document.getElementById("mssg").innerHTML =
+                    "Attempts left: " + (3 - attempts);
+            } 
+            else {
+                document.getElementById("mssg").innerHTML = "Access Denied";
+            }
+        }
+        
+
+        
+    
+    
+    
+    
+    
+    
+        // function changeColor(){
+        //     let colors = ["red","green","blue","yellow","pink","grey"];
+        //     let random=Math.floor(Math.random() * colors.length);
+        //     document.body.style.backgroundColor=colors[random];
+        // }
+        // // setInterval(showTime,1000);
+        // // function showTime(){
+        //     let time=new Date();
+        //     document.getElementById("clock").innerHTML=
+        //     time.toLocaleTimeString();
+        // }
+        // function login(){
+        //     let u=document.getElementById("user").value;
+        //     let p=document.getElementById("pass").value;
+
+        //     if (u=="admin" && p=="123"){
+        //         document.getElementById("msg").innerHTML="Login Successful👍👍"
+        //     }
+        //     else{
+        //         document.getElementById("msg").innerHTML="Invalid Credentials😒😒"
+        //     }
+        // }
+        
+        
+        
+        // let marks=82;
+        // if(marks>=90){
+        //     document.write("grade a");
+        // }else if(marks>=60){
+        //     document.write("grade b");
+        // }else{
+        //     document.write("grade c");
+        // }
+    </script>
+    
+    
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form id="form">
+
+    <input type="text" id="name">
+    <button type="submit">submit</button>
+   </form>
+    <script>
+document.getElementById("form").addEventListener("submit",
+function(e){
+    let name=document.getElementById("name").value;
+
+    if(name===""){
+        e.preventDefault();
+        alert("name cannot be empty");
+    }
+});
+    </script>
+    <!-- <h2>javascript dom- change content</h2>
+    <p id="demo">hello</p>
+    <button onclick="changeContent()">click me </button>
+    <script>
+
+        function changeContent(){
+
+            document.getElementById("demo").innerHTML="hello g10";
+        }
+    </script>
+     -->
+</body>
+</html>
